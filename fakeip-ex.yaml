@@ -24,6 +24,9 @@ payload:
   - '*.msftconnecttest.com'
   # Bilibili CDN
   - '*.mcdn.bilivideo.cn'
+  #jsmirror
+  - 'cdn.jsdmirror.com'
+  - 'cdn.jsdmirror.cn'
   # NTP
   - time.windows.com
   - time.nist.gov
